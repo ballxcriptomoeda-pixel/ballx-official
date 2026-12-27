@@ -112,6 +112,13 @@ evidências de funcionamento real do ecossistema
 
 ---
 
+Manuais para lojistas
+
+📘 [Manual da Integração BALLX + Bling](6-Manual_Integracao_Bling.md) — como conectar o seu Bling à ballx.store em 1 clique: produtos, estoque e pedidos sincronizados.
+
+
+---
+
 Sobre código e contratos não públicos
 
 Algumas camadas do sistema BALLX, como contratos de governança avançados e reservas do programa, não são publicadas neste repositório.
